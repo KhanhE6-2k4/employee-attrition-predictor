@@ -67,21 +67,21 @@ This project builds a **binary classification pipeline** on top of the IBM HR An
 
 ```mermaid
 flowchart TD
-    A[📂 data.csv\nRaw HR Dataset] --> B[🔍 Exploratory Data Analysis]
-    B --> C[📊 Statistical Profiling\nydata-profiling HTML Report]
-    B --> D[📉 Feature Distribution\nAnalysis vs Attrition]
+    A[📂 data.csv\nHR Dataset] --> B[🔍 Exploratory Data Analysis]
+    B --> C[📊 Statistical Profiling]
+    B --> D[📉 Feature Distribution]
     D --> E[⚙️ Data Preprocessing]
     E --> E1[Drop Zero-Variance Columns]
-    E --> E2[Drop Uninformative Columns\n]
-    E --> E3[Categorical Encoding\nBinary + One-Hot]
+    E --> E2[Drop Uninformative Columns]
+    E --> E3[Categorical Encoding]
     E1 & E2 & E3 --> F[🧩 Feature Matrix X]
     F --> G[✂️ Train/Test Split]
     G --> H1[🌲 Random Forest]
     G --> H2[⚡ XGBoost]
-    H1 & H2 --> I[📊 Model Evaluation\nROC-AUC · F1 · Confusion Matrix]
-    H2 --> J[🔦 Feature Importance\nTop Attrition Drivers]
-    H2 --> K[🧪 Intervention Simulator\nFinancial · Career · Well-being]
-    K --> L[📋 Retention Report\n __% Conversion Rate]
+    H1 & H2 --> I[📊 Model Evaluation]
+    H2 --> J[🔦 Feature Importance]
+    H2 --> K[🧪 Intervention Simulator]
+    K --> L[📋 Retention Report]
 ```
 
 ---
